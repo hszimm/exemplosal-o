@@ -18,7 +18,7 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
     }
 
     body {
-      background-color: #fff8f9;
+      background-color: #f1e0e9;
       color: #333;
     }
 
@@ -35,10 +35,30 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
       box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     }
 
+    /* ==== LOGO DO CABEÇALHO ==== */
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      height: 55px;
+      width: auto;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .logo:hover {
+      transform: scale(1.05);
+    }
+
     header h1 {
       font-size: 1.8rem;
       font-weight: 700;
       letter-spacing: 1px;
+      color: white;
+      font-family: 'Poppins', sans-serif;
     }
 
     nav ul {
@@ -59,19 +79,20 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
     }
 
     .hero {
-      background: linear-gradient(135deg, #ffd1dc, #fff, #ffe1e9);
+      background:linear-gradient(135deg, #ffffff , #ff69b4 ,#ffffff);
       text-align: center;
       padding: 6rem 5%;
     }
 
     .hero h2 {
       font-size: 2.8rem;
-      color: #ff69b4;
+      color: #ffffff;
+     
     }
 
     .hero p {
       margin-top: 1rem;
-      color: #666;
+      color: #000000;
       font-size: 1.2rem;
     }
 
@@ -110,7 +131,7 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
     }
 
     .card {
-      background: white;
+      background: #fdfdfd;
       border-radius: 15px;
       box-shadow: 0 4px 10px rgba(0,0,0,0.1);
       padding: 2rem 1.5rem;
@@ -227,12 +248,18 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
       iframe {
         height: 300px;
       }
+      .logo {
+        height: 45px;
+      }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>GlowUp Beauty</h1>
+    <div class="logo-container">
+      <img src="fotos/logo.png" alt="Logo GlowUp Beauty" class="logo">
+      <h1>GlowUp Beauty</h1>
+    </div>
     <nav>
       <ul>
         <li><a href="#home">Início</a></li>
@@ -245,7 +272,7 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
   </header>
 
   <section id="home" class="hero">
-    <h2>Transforme seu visual com estilo 💖</h2>
+    <h2>Transforme seu visual com estilo</h2>
     <p>Um salão moderno, vibrante e feito para quem ama se sentir bem.</p>
     <button class="btn-primary">Agende seu horário</button>
   </section>
@@ -253,9 +280,9 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
   <section id="servicos">
     <h3>Nossos Serviços</h3>
     <div class="services">
-      <div class="card"><img src="https://images.unsplash.com/photo-1622396481228-5e6bbdc74772" alt="Cabelo"><h4>Cabelos</h4><p>Cortes, coloração, hidratação e tratamentos exclusivos.</p></div>
-      <div class="card"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371" alt="Unhas"><h4>Unhas</h4><p>Manicure, pedicure e alongamentos com estilo jovem e criativo.</p></div>
-      <div class="card"><img src="https://images.unsplash.com/photo-1587000655179-9156d4b2c7b9" alt="Sobrancelhas"><h4>Sobrancelhas</h4><p>Design, henna e micropigmentação para realçar sua beleza.</p></div>
+      <div class="card"><img src="fotos/cabelo.jpg" alt="Cabelo"><h4>Cabelos</h4><p>Cortes, coloração, hidratação e tratamentos exclusivos.</p></div>
+      <div class="card"><img src="fotos/unhas 01.jpg" alt="Unhas"><h4>Unhas</h4><p>Manicure, pedicure e alongamentos com estilo jovem e criativo.</p></div>
+      <div class="card"><img src="fotos/servirsossobrancelha.jpg" alt="Sobrancelhas"><h4>Sobrancelhas</h4><p>Design, henna e micropigmentação para realçar sua beleza.</p></div>
     </div>
   </section>
 
@@ -263,17 +290,17 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
     <h3>Conheça Nossa Equipe</h3>
     <div class="team">
       <div class="card"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Profissional"><h4>Ana Paula</h4><p>Especialista em cortes femininos e coloração.</p></div>
-      <div class="card"><img src="https://images.unsplash.com/photo-1594824476967-48c8b9642737" alt="Profissional"><h4>Lucas Silva</h4><p>Expert em barbearia moderna e cuidados masculinos.</p></div>
-      <div class="card"><img src="https://images.unsplash.com/photo-1611703378374-5ec6c8bc02a1" alt="Profissional"><h4>Camila Reis</h4><p>Designer de sobrancelhas e maquiadora profissional.</p></div>
+      <div class="card"><img src="fotos/logo oficial do versão whit.png" alt="Profissional"><h4>Galfo midias</h4><p>seu site personalizado do seu jetinho para potencializar e aumentar suas vendas!</p></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Profissional"><h4>ilutrativo</h4><p>Designer de sobrancelhas e maquiadora profissional.</p></div>
     </div>
   </section>
 
   <section id="galeria">
     <h3>Galeria</h3>
     <div class="gallery">
-      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371" alt="Galeria 1">
-      <img src="https://images.unsplash.com/photo-1622396481228-5e6bbdc74772" alt="Galeria 2">
-      <img src="https://images.unsplash.com/photo-1587000655179-9156d4b2c7b9" alt="Galeria 3">
+      <img src="fotos/galeria01.jpg" alt="Galeria 1">
+      <img src="fotos/galeria02.jpg" alt="Galeria 2">
+      <img src="fotos/galeria03.jpg" alt="Galeria 3">
     </div>
   </section>
 
@@ -281,7 +308,7 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
     <h3>Contato</h3>
     <div class="contact-info">
       <p><strong>📍 Endereço:</strong> Rua da Beleza, 123 - Centro</p>
-      <p><strong>📞 Telefone:</strong> (11) 98765-4321</p>
+      <p><strong>📞 Telefone:</strong> (67) 99281-1695</p>
       <p><strong>💌 E-mail:</strong> <a href="mailto:contato@glowupbeauty.com">contato@glowupbeauty.com</a></p>
       <p><strong>💬 WhatsApp:</strong> <a href="https://wa.me/5511987654321">Clique aqui para agendar</a></p>
     </div>
@@ -293,9 +320,9 @@ Desenvolvido para uso como amostra visual (HTML + CSS + JS)
 
   <footer>
     <p>© 2025 GlowUp Beauty Salon</p>
-    <p>Feito com 💗 por sua equipe criativa</p>
+    <p>Feito com 💗 por sua equipe Galfo midia</p>
   </footer>
 
-  <a href="https://wa.me/5511987654321" class="whatsapp-btn">💬</a>
+  <a href="https://wa.me/5567992811695" class="whatsapp-btn">💬</a>
 </body>
 </html>
